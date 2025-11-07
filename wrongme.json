@@ -1,0 +1,39 @@
+{
+  "file_name": "wrongme.json",
+  "project": "WrongMe",
+  "version": "1.0.0",
+  "description": "A sample JSON file for the WrongMe project.",
+  "created_at": "2025-11-07T00:00:00Z",
+  "author": "GARO",
+  "status": "active",
+  "settings": {
+    "debug_mode": true,
+    "auto_save": false,
+    "language": "en-US"
+  },
+  "logs": [
+    {
+      "id": 1,
+      "type": "warning",
+      "message": "User attempted unauthorized action.",
+      "timestamp": "2025-11-07T10:15:00Z"
+    },
+    {
+      "id": 2,
+      "type": "error",
+      "message": "Connection to server failed.",
+      "timestamp": "2025-11-07T10:17:45Z"
+    },
+    {
+      "id": 3,
+      "type": "info",
+      "message": "System restarted successfully.",
+      "timestamp": "2025-11-07T10:30:00Z"
+    }
+  ],
+  "metadata": {
+    "os": "Android 13",
+    "device": "21091116AC",
+    "environment": "development"
+  }
+}
